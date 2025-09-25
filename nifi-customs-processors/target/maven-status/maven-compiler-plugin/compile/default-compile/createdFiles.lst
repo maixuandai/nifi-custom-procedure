@@ -1,0 +1,11 @@
+vn\com\sbv\nifi\processors\customs\common\ParameterType.class
+vn\com\sbv\nifi\processors\customs\common\Parameter.class
+vn\com\sbv\nifi\processors\customs\ExecuteStoredProcedure.class
+vn\com\sbv\nifi\processors\customs\common\AttributeConstant.class
+vn\com\sbv\nifi\processors\customs\common\ParameterTypes.class
+vn\com\sbv\nifi\processors\customs\utils\JdbcHandler$1.class
+vn\com\sbv\nifi\processors\customs\utils\JdbcHandler.class
+vn\com\sbv\nifi\processors\customs\utils\JsonHandler.class
+vn\com\sbv\nifi\processors\customs\utils\LobHandler.class
+vn\com\sbv\nifi\processors\customs\utils\AttributeHandler.class
+vn\com\sbv\nifi\processors\customs\utils\TimeUtility.class
